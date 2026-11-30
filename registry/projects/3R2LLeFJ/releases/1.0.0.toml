@@ -1,0 +1,20 @@
+version = "1.0.0"
+kind = "native-mod"
+tag = "v1.0.0"
+published = "2026-11-30T08:25:51Z"
+sunrise = "dev-2026-11-26-ba1f24e"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1449679895
+dependencies = []
+
+[file]
+url = "https://github.com/rewenx/strangely-charming/releases/download/v1.0.0/strangely_charming-1.0.0.smod"
+size = 52801977
+sha256 = "6afa9c210de60320da84df260612b62476ea07d246d862de0b3bf53b94d2e3ee"
+attestation = "https://github.com/rewenx/strangely-charming/releases/download/v1.0.0/strangely_charming-1.0.0.smod.sigstore.json"
+
+[page]
+url = "https://github.com/rewenx/strangely-charming/releases/download/v1.0.0/strangely_charming-1.0.0.page.tar"
+size = 1310208
+sha256 = "11fad91d19530ff9d8792b11f6963b8df8c64665adcb333532a1d2592b9c5b96"
+attestation = "https://github.com/rewenx/strangely-charming/releases/download/v1.0.0/strangely_charming-1.0.0.page.tar.sigstore.json"
