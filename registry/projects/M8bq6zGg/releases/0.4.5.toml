@@ -1,0 +1,20 @@
+version = "0.4.5"
+kind = "native-mod"
+tag = "creature/v0.4.5"
+published = "2026-12-01T14:37:43Z"
+sunrise = "nightly-2026-11-20-9425651"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1449407242
+dependencies = []
+
+[file]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/creature/v0.4.5/creature-0.4.5.smod"
+size = 201782
+sha256 = "2a1fa4b00a8550aede082e0e88dbfa5362c5b20ec9f3056b3d86cfa0d3b33dc7"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/creature/v0.4.5/creature-0.4.5.smod.sigstore.json"
+
+[page]
+url = "https://github.com/EAnathos/sunrise-creatures/releases/download/creature/v0.4.5/creature-0.4.5.page.tar"
+size = 85504
+sha256 = "597697cef7c8c5a405d77688b53decb9dcd5b4b420058e5a1b8fd64e78c60408"
+attestation = "https://github.com/EAnathos/sunrise-creatures/releases/download/creature/v0.4.5/creature-0.4.5.page.tar.sigstore.json"
