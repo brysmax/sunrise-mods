@@ -1,0 +1,20 @@
+version = "0.2.4"
+kind = "native-mod"
+tag = "v0.2.4"
+published = "2026-12-03T14:16:59Z"
+sunrise = "dev-2026-12-02-814d486"
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml@refs/tags/release-v1"
+repository = 1480159493
+dependencies = []
+
+[file]
+url = "https://github.com/Aiken1609/uni-viewer-sunrise/releases/download/v0.2.4/universal_viewer-0.2.4.smod"
+size = 136397
+sha256 = "6a6577d86827ff19c6d388e4260c23c0ef2f9624bbf16807dcec9dad90161fc1"
+attestation = "https://github.com/Aiken1609/uni-viewer-sunrise/releases/download/v0.2.4/universal_viewer-0.2.4.smod.sigstore.json"
+
+[page]
+url = "https://github.com/Aiken1609/uni-viewer-sunrise/releases/download/v0.2.4/universal_viewer-0.2.4.page.tar"
+size = 3652608
+sha256 = "d9294eec32b3c24cd781c5fd7493109a5a4270cb3e9c3af2d8c0930b147606ed"
+attestation = "https://github.com/Aiken1609/uni-viewer-sunrise/releases/download/v0.2.4/universal_viewer-0.2.4.page.tar.sigstore.json"
