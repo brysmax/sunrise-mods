@@ -1,0 +1,9 @@
+id = "1cEXp3OJ"
+slug = "jei-1cexp3oj"
+mod = "jei"
+kind = "native-mod"
+owners = ["Joeypc6"]
+repository = 1460980278
+path = "."
+workflow = "sunrise-org/sunrise-mods/.github/workflows/release.yml"
+registered = "2026-11-29"
